@@ -92,23 +92,13 @@ Data profil diatur pada objek `Profile` di dalam file `lib/pages/profil_page.dar
 
 Gambar profil dan gambar header disimpan di folder `assets/images/`. Jika mengganti gambar, sesuaikan nama atau lokasi file pada kode dan pastikan folder aset tetap terdaftar pada bagian `flutter.assets` di `pubspec.yaml`.
 
-> **Catatan:** Pastikan alamat email dan nomor telepon yang ditampilkan merupakan data yang memang ingin dipublikasikan sebelum mengunggah repositori ke GitHub.
 
 ## Dokumentasi Tampilan
-
-Tambahkan tangkapan layar aplikasi pada bagian ini setelah aplikasi dijalankan. Contoh susunan berkas:
-
-```text
-screenshots/
-├── profil-utama.png
-├── mode-gelap.png
-└── pilihan-warna.png
-```
-
-Setelah gambar dimasukkan ke folder `screenshots`, tampilkan di README dengan format berikut:
-
 ```markdown
 ![Halaman profil](screenshots/profil-utama.png)
+![Informasi kontak](screenshots/informasi-kontak.png)
+![Hobi](screenshots/hobi.png)
+![Skill dan bandfavorit](screenshots/skill-band-favorit.png)
 ![Mode gelap](screenshots/mode-gelap.png)
 ![Pilihan warna tema](screenshots/pilihan-warna.png)
 ```
@@ -119,7 +109,3 @@ Setelah gambar dimasukkan ke folder `screenshots`, tampilkan di README dengan fo
 - Mode terang dan gelap saat ini dikelola oleh state pada widget utama.
 - Data profil masih ditulis langsung di dalam kode, belum menggunakan database atau layanan backend.
 - Persentase keterampilan merupakan nilai yang ditentukan pada data profil dan dapat disesuaikan.
-
-## Lisensi
-
-Proyek ini dibuat untuk keperluan pembelajaran dan tugas perkuliahan. Aset gambar yang digunakan perlu dipastikan memiliki hak penggunaan yang sesuai apabila repositori dipublikasikan secara umum.
