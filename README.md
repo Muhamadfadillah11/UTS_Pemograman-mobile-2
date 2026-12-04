@@ -94,14 +94,25 @@ Gambar profil dan gambar header disimpan di folder `assets/images/`. Jika mengga
 
 
 ## Dokumentasi Tampilan
-```markdown
+
+### Halaman Profil
 ![Halaman profil](screenshots/profil-utama.png)
+
+### Informasi Kontak
 ![Informasi kontak](screenshots/informasi-kontak.png)
+
+### Hobi
 ![Hobi](screenshots/hobi.png)
-![Skill dan bandfavorit](screenshots/skill-band-favorit.png)
+
+### Skill dan Band Favorit
+![Skill dan band favorit](screenshots/skill-band-favorit.png)
+
+### Mode Gelap
 ![Mode gelap](screenshots/mode-gelap.png)
+
+### Pilihan Warna Tema
 ![Pilihan warna tema](screenshots/pilihan-warna.png)
-```
+
 
 ## Catatan Pengembangan
 
